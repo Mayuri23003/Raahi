@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tour Packages — Raahi</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Luxury Typography: Cormorant Garamond + Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===================== NAVIGATION ===================== -->
+    <nav class="navbar navbar-expand-lg lux-navbar sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Raa<span class="brand-accent">hi</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="destinations.html">Destinations</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="packages.html">Tour Packages</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <div class="d-flex gap-2">
+                    <a href="login.html" class="btn btn-nav">Login</a>
+                    <a href="signup.html" class="btn btn-nav">Sign Up</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===================== PAGE HERO ===================== -->
+    <section class="page-hero-banner page-hero-banner--packages">
+        <img src="asstes/images/packages-hero.jpg"
+             alt="Scenic travel destination">
+        <div class="page-hero-text">
+            <p class="eyebrow mb-3">Signature Journeys</p>
+            <h1>Curated Journeys</h1>
+            <p>Discover thoughtfully designed journeys and unforgettable travel experiences.</p>
+        </div>
+    </section>
+
+    <!-- ===================== PACKAGES SECTION ===================== -->
+    <section id="packages" class="section-pad bg-soft-white">
+        <div class="container">
+            <!-- Search & Filter -->
+            <div class="row justify-content-center mb-5">
+                <div class="col-md-5 mb-3 mb-md-0">
+                    <div class="input-group">
+                        <span class="input-group-text">
+                            <i class="bi bi-search"></i>
+                        </span>
+                        <input type="text" id="searchInput" class="form-control" placeholder="Search packages by name..." aria-label="Search tour packages">
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <select id="categoryFilter" class="form-select" aria-label="Filter by category">
+                        <option value="All">All Categories</option>
+                        <option value="Budget">Budget</option>
+                        <option value="Premium">Premium</option>
+                        <option value="Adventure">Adventure</option>
+                        <option value="Family">Family</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- No results message -->
+            <div id="noResults" class="alert alert-info text-center d-none" role="alert">
+                No tour packages match your search. Try a different keyword or category.
+            </div>
+
+            <!-- Package Cards (rendered dynamically by script.js) -->
+            <div id="packageGrid" class="row g-4"></div>
+        </div>
+    </section>
+
+    <!-- ===================== BOOKING MODAL ===================== -->
+    <div class="modal fade" id="bookingModal" tabindex="-1" aria-labelledby="bookingModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header bg-chalochale">
+                    <h5 class="modal-title" id="bookingModalLabel">Reserve Your Journey</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <!-- Package details -->
+                    <div class="card mb-4">
+                        <div class="card-body">
+                            <span class="card-meta mb-1 d-block">Selected Journey</span>
+                            <h6 class="card-title mb-1" id="modalPackageName">Package Name</h6>
+                            <p class="mb-1"><strong>Price:</strong> <span id="modalPackagePrice">₹0</span></p>
+                            <p class="mb-1"><strong>Duration:</strong> <span id="modalPackageDuration">0 days</span></p>
+                            <p class="mb-0 text-muted small" id="modalPackageDescription">Package description</p>
+                        </div>
+                    </div>
+
+                    <!-- Booking form -->
+                    <form id="bookingForm" novalidate>
+                        <div class="mb-3">
+                            <label for="travelerName" class="lux-label">Full Name <span class="text-danger">*</span></label>
+                            <input type="text" class="form-control" id="travelerName" name="travelerName" required>
+                            <div class="invalid-feedback">Please enter your name.</div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="travelerEmail" class="lux-label">Email <span class="text-danger">*</span></label>
+                            <input type="email" class="form-control" id="travelerEmail" name="travelerEmail" required>
+                            <div class="invalid-feedback">Please enter a valid email address.</div>
+                        </div>
+                        <div class="mb-4">
+                            <label for="travelerCount" class="lux-label">Number of Travelers <span class="text-danger">*</span></label>
+                            <input type="number" class="form-control" id="travelerCount" name="travelerCount" min="1" required>
+                            <div class="invalid-feedback">Please enter at least 1 traveler.</div>
+                        </div>
+                        <button type="submit" class="btn btn-chalochale w-100" id="submitBookingBtn">Submit Booking</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================== BOOKING CONFIRMATION ALERT ===================== -->
+    <div class="container mb-5">
+        <div id="bookingAlert" class="alert alert-success alert-dismissible fade show d-none" role="alert">
+            <strong>Booking Confirmed!</strong> <span id="bookingAlertMessage"></span>
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+    </div>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="lux-footer pt-5 pb-4">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <p class="footer-brand">Raa<span>hi</span></p>
+                    <p class="mt-3 mb-3" style="font-size:0.95rem;">
+                        A luxury travel house crafting journeys beyond the ordinary — for the curious traveller.
+                    </p>
+                    <div class="d-flex gap-3">
+                        <a href="#" aria-label="Instagram"><i class="bi bi-instagram" style="font-size:1.2rem;color:var(--gold);"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="bi bi-facebook" style="font-size:1.2rem;color:var(--gold);"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x" style="font-size:1.2rem;color:var(--gold);"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="bi bi-youtube" style="font-size:1.2rem;color:var(--gold);"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-6">
+                    <h6>Explore</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="index.html">Home</a></li>
+                        <li class="mb-2"><a href="destinations.html">Destinations</a></li>
+                        <li class="mb-2"><a href="packages.html">Tour Packages</a></li>
+                        <li class="mb-2"><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-6">
+                    <h6>Company</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="contact.html">Contact</a></li>
+                        <li class="mb-2"><a href="login.html">Login</a></li>
+                        <li class="mb-2"><a href="signup.html">Sign Up</a></li>
+                        <li class="mb-2"><a href="packages.html">Book a Trip</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h6>Contact</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="bi bi-telephone me-2" style="color:var(--gold);"></i>+91 98765 43210</li>
+                        <li class="mb-2"><i class="bi bi-envelope me-2" style="color:var(--gold);"></i>hello@raahi.com</li>
+                        <li class="mb-2"><i class="bi bi-geo-alt me-2" style="color:var(--gold);"></i>Mumbai, Maharashtra, India</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom text-center">
+                &copy; 2026 Raahi Travel. All rights reserved. Crafted with passion for the journey.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>

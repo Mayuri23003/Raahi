@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raahi — Beyond the Ordinary</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Luxury Typography: Cormorant Garamond + Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="nuru-page">
+
+    <!-- ===================== NAVIGATION ===================== -->
+    <nav class="navbar navbar-expand-lg lux-navbar sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Raa<span class="brand-accent">hi</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="destinations.html">Destinations</a></li>
+                    <li class="nav-item"><a class="nav-link" href="packages.html">Tour Packages</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <div class="d-flex gap-2">
+                    <a href="login.html" class="btn btn-nav">Login</a>
+                    <a href="signup.html" class="btn btn-nav">Sign Up</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===================== HERO — clean architectural photograph, no overlay ===================== -->
+    <section class="nuru-hero">
+        <div class="hero-image-section">
+            <img src="asstes/images/gramophone-banner.png"
+                 alt="Vintage gramophone on an antique table in a luxurious heritage interior">
+        </div>
+        <div class="nuru-hero-panel">
+            <div class="container text-center">
+                <p class="eyebrow mb-4">Raahi &nbsp;·&nbsp; Est. 2026</p>
+                <h1>Beyond the Ordinary.</h1>
+                <p class="hero-sub mx-auto">Discover extraordinary destinations and journeys designed to inspire.</p>
+                <a href="packages.html" class="btn btn-outline-gold">Explore Journeys</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== EDITORIAL INTRO — burgundy panel on beige ===================== -->
+    <section class="nuru-section">
+        <div class="container">
+            <div class="nuru-panel p-5 p-lg-5">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-6">
+                        <p class="eyebrow mb-3">The Raahi Way</p>
+                        <h2 class="nuru-title">Travel as an Art Form</h2>
+                        <p class="nuru-lead">
+                            "We don't sell trips. We compose journeys — each one an editorial story
+                            written in landscapes, light and human connection."
+                        </p>
+                        <p class="nuru-text">
+                            Raahi is a luxury travel house for the modern explorer. From private
+                            Himalayan retreats to backwater sojourns and royal Rajasthan escapes,
+                            every itinerary is hand-crafted by travellers, for travellers.
+                        </p>
+                        <a href="about.html" class="btn btn-outline-gold mt-3">Our Story</a>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="gold-frame">
+                            <img src="https://images.pexels.com/photos/19046029/pexels-photo-19046029.jpeg?auto=compress&cs=tinysrgb&w=900"
+                                 alt="Illuminated Moroccan archway at night"
+                                 class="img-fluid character-img">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== FEATURED DESTINATIONS — asymmetric editorial ===================== -->
+    <section class="nuru-section">
+        <div class="container">
+            <div class="nuru-panel p-5 p-lg-5">
+                <div class="text-center mb-5">
+                    <p class="eyebrow mb-2">Wanderlust, Curated</p>
+                    <h2 class="nuru-title centered">Featured Destinations</h2>
+                </div>
+                <div class="row g-4">
+                    <div class="col-lg-7">
+                        <div class="destination-card" style="height:100%;min-height:520px;">
+                            <img src="https://images.pexels.com/photos/37940208/pexels-photo-37940208.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Anjuna Beach, Goa">
+                            <div class="destination-overlay">
+                                <span class="card-meta mb-1">Coastal India</span>
+                                <h3 class="destination-name">Goa</h3>
+                                <p class="destination-desc">Sun-kissed shores, swaying palms and golden sunsets.</p>
+                                <a href="destinations.html" class="btn btn-outline-gold">Explore Destination</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-5 d-flex flex-column gap-4">
+                        <div class="destination-card flex-fill" style="min-height:250px;">
+                            <img src="https://images.pexels.com/photos/34588372/pexels-photo-34588372.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Kerala backwaters houseboat">
+                            <div class="destination-overlay">
+                                <span class="card-meta mb-1">Backwater India</span>
+                                <h3 class="destination-name" style="font-size:1.5rem;">Kerala</h3>
+                                <a href="destinations.html" class="btn btn-outline-gold">Explore Destination</a>
+                            </div>
+                        </div>
+                        <div class="destination-card flex-fill" style="min-height:250px;">
+                            <img src="https://images.pexels.com/photos/30171014/pexels-photo-30171014.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Hawa Mahal, Jaipur">
+                            <div class="destination-overlay">
+                                <span class="card-meta mb-1">Royal India</span>
+                                <h3 class="destination-name" style="font-size:1.5rem;">Rajasthan</h3>
+                                <a href="destinations.html" class="btn btn-outline-gold">Explore Destination</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center mt-5">
+                    <a href="destinations.html" class="btn btn-gold">View All Destinations</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== SIGNATURE JOURNEYS ===================== -->
+    <section class="nuru-section">
+        <div class="container">
+            <div class="nuru-panel p-5 p-lg-5">
+                <div class="text-center mb-5">
+                    <p class="eyebrow mb-2">Signature Journeys</p>
+                    <h2 class="nuru-title centered">Popular Luxury Experiences</h2>
+                    <p class="nuru-text mx-auto" style="max-width:560px;">A glimpse of the journeys our guests return home raving about.</p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="lux-card">
+                            <img src="https://images.pexels.com/photos/34588372/pexels-photo-34588372.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Kerala Backwater Cruise" class="card-img-top">
+                            <div class="card-body">
+                                <span class="badge text-bg-dark mb-2" style="background:var(--maroon-dark)!important;letter-spacing:.12em;text-transform:uppercase;font-size:.65rem;">Premium</span>
+                                <h3 class="card-title">Kerala Backwater Cruise</h3>
+                                <p class="card-text">Drift through palm-fringed backwaters aboard a luxury houseboat with private chef and Ayurvedic spa.</p>
+                                <div class="d-flex justify-content-between align-items-center mt-3">
+                                    <span class="card-price">₹18,499</span>
+                                    <span class="card-meta">4D / 3N</span>
+                                </div>
+                                <a href="packages.html" class="btn btn-chalochale w-100 mt-3">Explore Journey</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="lux-card">
+                            <img src="https://images.pexels.com/photos/30671752/pexels-photo-30671752.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Himalayan Adventure" class="card-img-top">
+                            <div class="card-body">
+                                <span class="badge text-bg-dark mb-2" style="background:var(--maroon-dark)!important;letter-spacing:.12em;text-transform:uppercase;font-size:.65rem;">Adventure</span>
+                                <h3 class="card-title">Himalayan Adventure</h3>
+                                <p class="card-text">Trek snow-capped ridges, camp beneath endless stars and wake to mountain sunrises.</p>
+                                <div class="d-flex justify-content-between align-items-center mt-3">
+                                    <span class="card-price">₹21,999</span>
+                                    <span class="card-meta">7D / 6N</span>
+                                </div>
+                                <a href="packages.html" class="btn btn-chalochale w-100 mt-3">Explore Journey</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="lux-card">
+                            <img src="https://images.pexels.com/photos/30171014/pexels-photo-30171014.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Royal Rajasthan" class="card-img-top">
+                            <div class="card-body">
+                                <span class="badge text-bg-dark mb-2" style="background:var(--maroon-dark)!important;letter-spacing:.12em;text-transform:uppercase;font-size:.65rem;">Premium</span>
+                                <h3 class="card-title">Royal Rajasthan</h3>
+                                <p class="card-text">Palace stays, desert safaris and royal hospitality across Jaipur, Jodhpur and Udaipur.</p>
+                                <div class="d-flex justify-content-between align-items-center mt-3">
+                                    <span class="card-price">₹32,999</span>
+                                    <span class="card-meta">8D / 7N</span>
+                                </div>
+                                <a href="packages.html" class="btn btn-chalochale w-100 mt-3">Explore Journey</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center mt-5">
+                    <a href="packages.html" class="btn btn-gold">View All Journeys</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== WHY CHOOSE RAAHI ===================== -->
+    <section class="nuru-section">
+        <div class="container">
+            <div class="nuru-panel p-5 p-lg-5">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-5 order-lg-2">
+                        <img src="https://images.pexels.com/photos/10762371/pexels-photo-10762371.jpeg?auto=compress&cs=tinysrgb&w=1000"
+                             alt="Female trekker with backpack on a mountain trail"
+                             class="img-fluid character-img">
+                    </div>
+                    <div class="col-lg-7 order-lg-1">
+                        <p class="eyebrow mb-3">The Raahi Promise</p>
+                        <h2 class="nuru-title">Why Travel With Us</h2>
+                        <div class="row g-4 mt-2">
+                            <div class="col-sm-6">
+                                <h5 class="nuru-sub">Curated Journeys</h5>
+                                <p class="nuru-text mb-0">Every itinerary is hand-picked by travellers who have walked the path themselves.</p>
+                            </div>
+                            <div class="col-sm-6">
+                                <h5 class="nuru-sub">Bespoke Travel</h5>
+                                <p class="nuru-text mb-0">Tailor-made experiences — from solo escapes to family celebrations.</p>
+                            </div>
+                            <div class="col-sm-6">
+                                <h5 class="nuru-sub">Transparent Pricing</h5>
+                                <p class="nuru-text mb-0">One honest price. No hidden fees, no surprises at checkout.</p>
+                            </div>
+                            <div class="col-sm-6">
+                                <h5 class="nuru-sub">24/7 Concierge</h5>
+                                <p class="nuru-text mb-0">Real humans, always on call — before, during and after your journey.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== TESTIMONIAL BAND ===================== -->
+    <section class="nuru-section">
+        <div class="container">
+            <div class="nuru-panel maroon p-5 text-center">
+                <div class="divider-ornament mb-4"><span>✦</span></div>
+                <p class="nuru-lead mx-auto" style="max-width:760px;">
+                    "Raahi turned our anniversary into a story we'll tell for the rest of our lives.
+                    Every detail felt considered, every moment felt cinematic."
+                </p>
+                <p class="card-meta mt-4">— The Sharma Family, Kerala Backwater Cruise</p>
+                <div class="divider-ornament mt-4"><span>✦</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="lux-footer pt-5 pb-4">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <p class="footer-brand">Raa<span>hi</span></p>
+                    <p class="mt-3 mb-3" style="font-size:0.95rem;">
+                        A luxury travel house crafting journeys beyond the ordinary — for the curious traveller.
+                    </p>
+                    <div class="d-flex gap-3">
+                        <a href="#" aria-label="Instagram"><i class="bi bi-instagram" style="font-size:1.2rem;color:var(--gold);"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="bi bi-facebook" style="font-size:1.2rem;color:var(--gold);"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x" style="font-size:1.2rem;color:var(--gold);"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="bi bi-youtube" style="font-size:1.2rem;color:var(--gold);"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-6">
+                    <h6>Explore</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="index.html">Home</a></li>
+                        <li class="mb-2"><a href="destinations.html">Destinations</a></li>
+                        <li class="mb-2"><a href="packages.html">Tour Packages</a></li>
+                        <li class="mb-2"><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-6">
+                    <h6>Company</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="contact.html">Contact</a></li>
+                        <li class="mb-2"><a href="login.html">Login</a></li>
+                        <li class="mb-2"><a href="signup.html">Sign Up</a></li>
+                        <li class="mb-2"><a href="packages.html">Book a Trip</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h6>Contact</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="bi bi-telephone me-2" style="color:var(--gold);"></i>+91 98765 43210</li>
+                        <li class="mb-2"><i class="bi bi-envelope me-2" style="color:var(--gold);"></i>hello@raahi.com</li>
+                        <li class="mb-2"><i class="bi bi-geo-alt me-2" style="color:var(--gold);"></i>Mumbai, Maharashtra, India</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom text-center">
+                &copy; 2026 Raahi Travel. All rights reserved. Crafted with passion for the journey.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
